@@ -122,14 +122,4 @@ These photographs document the breadboard assembly and illuminated indicator LED
 <tr><td><a href="assets/hardware/breadboard-overview.png"><img src="assets/hardware/breadboard-overview.png" alt="Full breadboard assembly with connected jumper wires and lit LEDs" width="220"></a></td><td><a href="assets/hardware/red-led-closeup.png"><img src="assets/hardware/red-led-closeup.png" alt="Close-up of red LEDs on the breadboard" width="220"></a></td><td><a href="assets/hardware/blue-green-led-closeup.png"><img src="assets/hardware/blue-green-led-closeup.png" alt="Close-up of blue and green LEDs in the circuit" width="220"></a></td></tr>
 </table>
 
-## Documentation and evidence
-
-- [Detailed design notes](docs/design-notes.md): signals, timing, state logic, implementation and report discrepancies.
-- [Original group report](docs/IE3004_Group_10_DSD.pdf): architecture, K-maps, Proteus screenshots, EasyEDA layout images, waveform and physical-build images.
-- [Proteus source](proteus/ROOT.DSN): editable schematic supplied in the original project ZIP.
-- [Full schematic screenshot](assets/proteus-schematic.png): quick visual overview; zoom into the Proteus source for net-level review.
-- [EasyEDA screenshots](assets/easyeda/): schematic sheets and PCB layout views supplied after the initial project archive.
-- [Breadboard photographs](assets/hardware/): physical assembly and LED close-ups.
-- 
-
 
